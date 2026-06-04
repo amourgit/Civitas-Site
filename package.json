@@ -1,15 +1,16 @@
 {
-  "name": "civitas-site-temp",
-  "version": "0.1.0",
+  "name": "civitas-site",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --port ${PORT:-3000}",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start --port ${PORT:-3000}",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@next/font": "^14.2.15",
     "clsx": "^2.1.1",
     "framer-motion": "^12.40.0",
     "lucide-react": "^1.17.0",
